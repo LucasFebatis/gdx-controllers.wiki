@@ -36,4 +36,4 @@ L2 (Not Mapped) (Only by Axis)
 
 R2 (Not Mapped) (Only by Axis)
 
-//TODO: in Windows, Android, iOS, Raspberry (Retropie)
+### TODO: in Windows, Android, iOS, Raspberry (Retropie)
