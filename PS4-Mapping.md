@@ -1,5 +1,7 @@
 ## In MacOS
 
+### Buttons
+
 0 = Cross
 
 1 = Circle
@@ -35,5 +37,17 @@ Touche (Not Mapped)
 L2 (Not Mapped) (Only by Axis)
 
 R2 (Not Mapped) (Only by Axis)
+
+### Axis
+
+0 = Axis L Horizontal
+1 = Axis L Vertical
+
+2 = Axis R Horizontal
+3 = Axis R Vertical
+
+4 = L2
+5 = R2
+
 
 ### TODO: in Windows, Android, iOS, Raspberry (Retropie)
