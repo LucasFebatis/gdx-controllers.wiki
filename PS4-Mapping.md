@@ -38,7 +38,7 @@ L2 (Not Mapped) (Only by Axis)
 
 R2 (Not Mapped) (Only by Axis)
 
-### Axis
+### Axises
 
 0 = Axis L Horizontal
 
